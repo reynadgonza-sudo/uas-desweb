@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portal pelanggan layanan laundry.">
+  <title>Lacak Cucian | Petika Wash</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><img class="brand-logo" src="logo-petika.png" alt="Logo Petika Wash"><span>Petika <span class="brand-accent">Wash</span><small>Customer Portal</small></span></a>
+      <p class="nav-caption">MENU PELANGGAN</p>
+      <nav><a class="nav-link " href="index.html"><span>⌂</span>Beranda</a>
+<a class="nav-link active" href="tracking.html"><span>⌖</span>Lacak Cucian</a>
+<a class="nav-link " href="booking.html"><span>+</span>Booking Laundry</a>
+<a class="nav-link " href="harga.html"><span>▤</span>Daftar Harga</a>
+<a class="nav-link " href="pembayaran.html"><span>◈</span>Pembayaran</a>
+<a class="nav-link " href="riwayat.html"><span>◷</span>Riwayat Pesanan</a>
+<a class="nav-link " href="bantuan.html"><span>?</span>Bantuan & Kontak</a></nav>
+      <div class="sidebar-help"><span>?</span><div><strong>Perlu bantuan?</strong><small>Tim kami siap membantu.</small><a href="bantuan.html">Hubungi kami</a></div></div>
+      <a class="logout" href="index.html">↪ <span>Kembali ke beranda</span></a>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><div><span class="mobile-brand">Petika Wash</span><p>Portal Pelanggan <span>/</span> Lacak Cucian</p></div><div class="profile"><div class="avatar">RG</div><div><strong>Reynad Gonza</strong><small>Pelanggan</small></div><span class="chevron">⌄</span></div></header>
+      <div class="page-content">
+<section class="page-intro"><p class="eyebrow">PANTAU PESANAN</p><h2>Lacak status cucian Anda</h2><p>Masukkan nomor pesanan untuk melihat perkembangan proses laundry.</p></section>
+<article class="panel tracking-search"><form class="search-form" onsubmit="event.preventDefault();document.getElementById('tracking-result').hidden=false"><label for="order-id">Nomor pesanan</label><div class="input-action"><input id="order-id" value="LDY-2026-012" placeholder="Contoh: LDY-2026-012"><button class="btn" type="submit">Lacak Pesanan</button></div></form></article>
+<article class="panel" id="tracking-result"><div class="panel-heading"><div><p class="eyebrow">DETAIL PESANAN</p><h3>#LDY-2026-012</h3></div><span class="status processing">Sedang diproses</span></div><p class="muted">Layanan cuci komplit · 4 kg · 22 Desember 2026</p>
+<div class="timeline"><div class="timeline-step complete"><i>✓</i><div><strong>Pesanan diterima</strong><small>Pesanan berhasil dicatat.</small></div></div><div class="timeline-step complete"><i>✓</i><div><strong>Pencucian</strong><small>Cucian sedang melalui proses pencucian.</small></div></div><div class="timeline-step current"><i>3</i><div><strong>Pengeringan dan penyetrikaan</strong><small>Menunggu proses berikutnya.</small></div></div><div class="timeline-step"><i>4</i><div><strong>Siap diambil</strong><small>Anda akan mendapat informasi saat selesai.</small></div></div></div>
+</article>
+<footer>© 2026 Petika Wash. Layanan laundry untuk kebutuhan Anda.</footer></div>
+    </main>
+  </div>
+</body>
+</html>

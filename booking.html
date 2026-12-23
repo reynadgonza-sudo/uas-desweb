@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portal pelanggan layanan laundry.">
+  <title>Booking Laundry | Petika Wash</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><img class="brand-logo" src="logo-petika.png" alt="Logo Petika Wash"><span>Petika <span class="brand-accent">Wash</span><small>Customer Portal</small></span></a>
+      <p class="nav-caption">MENU PELANGGAN</p>
+      <nav><a class="nav-link " href="index.html"><span>⌂</span>Beranda</a>
+<a class="nav-link " href="tracking.html"><span>⌖</span>Lacak Cucian</a>
+<a class="nav-link active" href="booking.html"><span>+</span>Booking Laundry</a>
+<a class="nav-link " href="harga.html"><span>▤</span>Daftar Harga</a>
+<a class="nav-link " href="pembayaran.html"><span>◈</span>Pembayaran</a>
+<a class="nav-link " href="riwayat.html"><span>◷</span>Riwayat Pesanan</a>
+<a class="nav-link " href="bantuan.html"><span>?</span>Bantuan & Kontak</a></nav>
+      <div class="sidebar-help"><span>?</span><div><strong>Perlu bantuan?</strong><small>Tim kami siap membantu.</small><a href="bantuan.html">Hubungi kami</a></div></div>
+      <a class="logout" href="index.html">↪ <span>Kembali ke beranda</span></a>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><div><span class="mobile-brand">Petika Wash</span><p>Portal Pelanggan <span>/</span> Booking Laundry</p></div><div class="profile"><div class="avatar">RG</div><div><strong>Reynad Gonza</strong><small>Pelanggan</small></div><span class="chevron">⌄</span></div></header>
+      <div class="page-content">
+<section class="page-intro"><p class="eyebrow">PESAN LAYANAN</p><h2>Buat booking laundry</h2><p>Isi informasi berikut untuk mengajukan pesanan laundry.</p></section>
+<form class="panel form-panel" onsubmit="event.preventDefault();alert('Contoh tampilan: booking berhasil dikirim. Hubungkan formulir ke backend untuk menyimpan pesanan.')">
+<div class="form-grid"><div class="field"><label for="nama">Nama pelanggan</label><input id="nama" value="Reynad Gonza" required></div><div class="field"><label for="telepon">Nomor telepon</label><input id="telepon" type="tel" placeholder="08xxxxxxxxxx" required></div><div class="field"><label for="layanan">Jenis layanan</label><select id="layanan"><option>Cuci komplit</option><option>Cuci saja</option><option>Setrika saja</option><option>Express</option></select></div><div class="field"><label for="berat">Estimasi berat (kg)</label><input id="berat" type="number" min="1" value="4" required></div><div class="field"><label for="tanggal">Tanggal penjemputan</label><input id="tanggal" type="date" required></div><div class="field"><label for="waktu">Waktu penjemputan</label><select id="waktu"><option>09.00 - 12.00</option><option>12.00 - 15.00</option><option>15.00 - 18.00</option></select></div><div class="field full"><label for="alamat">Alamat lengkap</label><textarea id="alamat" rows="3" placeholder="Masukkan alamat penjemputan"></textarea></div><div class="field full"><label for="catatan">Catatan (opsional)</label><textarea id="catatan" rows="2" placeholder="Contoh: hubungi saat tiba"></textarea></div></div>
+<div class="form-footer"><p class="muted">Biaya akhir mengikuti berat cucian setelah penimbangan.</p><button class="btn" type="submit">Kirim Booking</button></div></form>
+<footer>© 2026 Petika Wash. Layanan laundry untuk kebutuhan Anda.</footer></div>
+    </main>
+  </div>
+</body>
+</html>
